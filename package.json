@@ -1,6 +1,6 @@
 {
   "name": "react-native-control-volume",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "React Native module to read and set device volume (iOS and Android) and listen to hardware volume button changes",
   "main": "index.js",
   "scripts": {
